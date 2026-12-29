@@ -1,0 +1,31 @@
+# product-choice-partner
+
+> Agent workspace that helps a person decide what to build, or not to build, with
+> evidence from real people. The user chooses first; the agent prepares talks, sorts
+> answers, compares, disagrees and keeps one record for each topic. Verdicts: build,
+> change, stop, test again. Type B instruction-set (multi-file package), single agent.
+
+## Key entry points
+
+- CLAUDE.md / AGENTS.md / GEMINI.md: byte-identical entry files -- roles, six rules, routing, steps, memory, privacy
+- MEMORY.md: facts and lasting rules of this workspace
+- topics/index.md: all topics with step and status
+- README.md: quick start, design spec, test report
+
+## File manifest
+
+| File | Purpose |
+|------|---------|
+| .workflow-references/principles.md | P-01 to P-22: ideas on evidence, demand, scope, incentives, judgment |
+| .workflow-references/phase-1-frame.md | PHASE 1: fit, route, size of the bet, evidence bar, guesses |
+| .workflow-references/phase-2-decide.md | PHASE 2: Evidence, Compare, Choose, Test, Decide, Review; quality check |
+| .workflow-references/record-format.md | Record and index template, allowed values, the check |
+| .workflow-references/glossary.md | Controlled vocabulary |
+| .workflow-references/GIT_WORKFLOW.md | Git conventions |
+| .workflow-references/git-setup.md | New repository, settings for each device |
+| .workflow-references/git-recovery.md | Undo, lost work, leaked secrets |
+| memory/decision-memory.md | Decisions about the workspace |
+| memory/error-memory.md | Failed approaches |
+| scripts/check_record.py | Checks topic records: required fields, labels, IDs, order of dates, private data patterns |
+| evals/test_check_record.py | 55 tests of the record checker |
+| CHECKS | Commands that must exit 0 |

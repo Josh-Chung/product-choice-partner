@@ -1,0 +1,4 @@
+# Commands this package's checks run, one per line, from the package root.
+# Read by the maintaining repository's check runner. Each must exit 0.
+python evals/test_check_record.py
+python scripts/check_record.py topics
