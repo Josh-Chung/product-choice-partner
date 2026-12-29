@@ -106,6 +106,10 @@ def check(text):
         return bad, notes
     at = STEPS.index(head["Step"]) if head.get("Step") in STEPS else 0
 
+    right = "\n".join(parts.get("Right result", [])).strip()
+    if re.search(r"\n\s*(\n|[-*] |\d+\. )", right):
+        bad.append("Right result must be one paragraph; everything else goes under Notes")
+
     guesses = table(parts.get("Guesses", []))
     evidence = table(parts.get("Evidence", []))
     candidates = table(parts.get("Candidates", []))

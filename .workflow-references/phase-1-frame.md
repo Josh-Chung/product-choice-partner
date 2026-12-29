@@ -10,13 +10,22 @@ tags: [workflow, phase, frame]
 # PHASE 1 - Frame the Question
 
 > **Scope:** From the user's first sentence to a confirmed frame. Ask **one
-> question at a time, five at most** in this phase. If the user does not know,
-> write `missing` and go on.
+> question at a time, five at most** in this phase; asking for the yes in part 6
+> does not count. If the user does not know, write `missing` and go on.
 
 ## 1. Look at the old topics
 
 Read `topics/index.md`. If a lost candidate has a reopening condition that is now
 true, say so and ask whether it belongs here (P-13). Otherwise say nothing.
+
+**Then find out what already exists.** If the user brings an idea, the first question
+is: "Have you already made any part of this, or something close to it?" Ask again if
+you later see a sign of it, such as a folder, a draft or a tool made for it. Never
+leave this as `missing` while the user can answer.
+
+If something exists, use the route `existing`, ask who has used it, and write both
+under `Notes`. The question of the topic is then "Does it help a real person?", not
+"Should I build it?"
 
 ## 2. Does the method fit?
 
@@ -37,7 +46,7 @@ The user decides. If they want the full method anyway, continue.
 | "I want to build X" | `idea` | Who had this problem last week, and what did they do? |
 | A problem or a person | `problem` | What did this person do by hand last week, and why that way? |
 | Two or more options | `options` | What must be true for each one to be worth it? |
-| A product that exists | `existing` | What do users do now, and what made you doubt? |
+| Something that is already made, also a part or a draft | `existing` | Who has used it, and what did they do? |
 | Their own need | `personal` | When did it last happen to you, and what did you do? |
 
 For `idea`, keep the idea, but write the **problem behind it** as the candidate.
@@ -70,7 +79,11 @@ marks none, ask: "Which one would end this if it were false?"
 ## 6. Confirm
 
 Show the frame in at most eight lines: right result, route, size, evidence bar, the
-risky guess, what happens next. Ask for a yes or a change.
+risky guess, what happens next. Ask for a yes or a change, and nothing else in that
+message.
+
+**Only a clear yes to the frame is a yes.** An answer to another question, a new
+detail or a change is not one: save it, show the lines that changed, and ask again.
 
 **Condition for the next step:** the user confirmed the frame, the record has a
 right result, a bar and at least one risky guess, and the record check passes.

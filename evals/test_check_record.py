@@ -131,6 +131,9 @@ BROKEN = {
     "next": (sub("- Next: review on 2027-02-01\n", ""), "Next is empty"),
     "right_result": (sub("One problem that costs a bakery time every week.", ""), "Right result is empty"),
     "right_result_missing": (sub("One problem that costs a bakery time every week.", "missing"), "Right result is empty"),
+    "right_result_with_notes": (sub("every week.\n", "every week.\n\nThe user also said: two shops asked for it.\n"), "Right result must be one paragraph"),
+    "right_result_with_list": (sub("every week.\n", "every week.\n- Who has it: missing\n"), "Right result must be one paragraph"),
+    "right_result_notes_in_frame": (lambda t: step("Frame")(t).replace("every week.\n", "every week.\n\nThe problem behind it: missing\n"), "Right result must be one paragraph"),
     "decided_early": (step("Decide", "decided"), "decided needs the step Review"),
     "early_verdict": (lambda t: step("Frame")(t).replace("Verdict: build", "Verdict: maybe"), "Verdict must be one of"),
     "no_risky_guess": (sub("| yes | yes | supported |", "| yes | no | supported |"), "no guess is both unsure and fatal"),
@@ -172,6 +175,8 @@ BROKEN = {
 GOOD_VARIANTS = {
     "complete": lambda t: t,
     "stop_needs_no_page": lambda t: cut(t.replace("Verdict: build", "Verdict: stop").replace("- Review on: 2027-02-01\n", ""), "Decision page"),
+    "right_result_on_two_lines": lambda t: t.replace("a bakery time every week.", "a bakery time\nevery week."),
+    "notes": lambda t: t.replace("## Guesses", "## Notes\n\n- The user, in their words: \"two shops asked for it\"\n\nQuestions for the person:\n\n1. When did it last happen? (G1)\n\n## Guesses", 1),
     "exception": lambda t: t.replace("2 people, 1 commitment", "5 people, 3 commitments").replace("- Opened:", "- Bar exception: the user accepts the risk, only one week of work\n- Opened:"),
     "second_test_running": lambda t: step("Test", "waiting")(t).replace("Verdict: build", "Verdict: test again").replace("## Decision page", "## Test 2\n\n- Guess: G1\n- Way: a board in a normal week\n- Pass mark: 8 of 10\n- Stop mark: 3 of 10\n- Set on: 2027-01-02\n- Ends on: 2027-01-14\n- Result date: 2027-01-14\n- Result: 5 of 10\n\n## Decision page"),
     "fresh_topic": lambda t: "# Topic: x\n\n- Status: open\n- Step: Frame\n- Route: idea\n- Size: missing\n- Evidence bar: missing\n- Opened: 2026-12-01\n- Next: name the riskiest guess\n",

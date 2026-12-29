@@ -16,7 +16,11 @@ tags: [record, format, check]
 
 ## Rules for writing
 
-- Write what the user tells you **at once**, in their words.
+- Write what the user tells you **at once**, in their words. If no other section fits,
+  it goes under `Notes`.
+- `Right result` is one paragraph and holds nothing else.
+- When a `missing` is answered or a fact is corrected, change that line. Do not leave
+  the old line beside the new one.
 - A fact that nobody gave is `missing`. Never fill it with a guess.
 - Your own thoughts go only under `Agent thinks`.
 - People are `person-1`, `person-2`. No names, workplaces, addresses, phone
@@ -44,6 +48,13 @@ Add a section when its step begins, not before.
 ## Right result
 
 <one line: "A right result would be ...">
+
+## Notes
+
+- <the user's own words, what already exists, an idea kept for later>
+- Needs a trial: <guesses that a talk cannot answer>
+
+<the five questions for the person, when the step is Evidence>
 
 ## Guesses
 

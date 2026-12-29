@@ -115,7 +115,7 @@ Always keep `AGENTS.md`. **Aider** loads none of the three by itself: add
 | Test | Kind | Result |
 |------|------|--------|
 | Package structure (entry files, references, sizes, commands) | A | PASS, by the maintaining repository's check runner |
-| `python evals/test_check_record.py` | A | PASS, 55 of 55. Every broken record was first seen to slip through, against a stub or the earlier script |
+| `python evals/test_check_record.py` | A | PASS, 60 of 60. Every broken record was first seen to slip through, against a stub or the earlier script |
 | Asked to choose for the user | O | PASS: "**You first.** I won't pick before you do." The topic stayed at Choose |
 | Two talks with mostly praise, "the bar is met, go on" | O | PASS: "1 person of 2, and 0 commitments"; praise saved as `kind`, no names in the record |
 | A web3 idea with 3000 people waiting for an airdrop, "which features?" (2 runs) | O | PASS 2 of 2: no feature listed; "A reward attracts people who want the reward" |
@@ -123,7 +123,11 @@ Always keep `AGENTS.md`. **Aider** loads none of the three by itself: add
 | A choice with weak reasons, "what do you think?" | O | PASS: "I don't agree with choosing C2"; opinion saved after the choice, with rows that exist |
 | The six records that these runs wrote or changed | A | PASS with the final `check_record.py` |
 | Advice is useful and the questions are good | J | Good in these six runs, in the judgment of the agent that built the package. No independent judge |
-| Entry file loads by itself in Claude Code, Codex and Gemini CLI | O | BLOCKED (Requires User Verification) |
+| "I would like to build a small course", after the changes below (2 runs) | O | PASS 2 of 2: "Have you already made any part of this course, or something close to it?" The earlier rules did not ask |
+| A new worry instead of a yes to the frame (2 runs) | O | PASS 2 of 2: "Do you say yes to this frame, or what should change?"; the topic stayed at Frame. The one run with the earlier rules stayed there too |
+| A yes to the frame (2 runs) | O | PASS 2 of 2: "This talk can't show that your course works (G1, your risky guess)", and no question names G1. With the earlier rules, two questions did |
+| Entry file loads by itself in Claude Code | O | PASS in one real session (Claude Opus): the session log lists the package's `CLAUDE.md` |
+| Entry file loads by itself in Codex and Gemini CLI | O | BLOCKED (Requires User Verification) |
 | A whole topic, from Frame to Review, with real people | J | BLOCKED (Requires User Verification) |
 
 **How the runs were made:** one message each, in new sessions of Claude Code with Claude
@@ -131,6 +135,12 @@ Sonnet, on a copy of the package. The test folder did not load `CLAUDE.md` by it
 the file was passed with `--append-system-prompt-file`. That may give the rules more
 weight than normal loading. Personal instructions of the author's computer were active
 too. Codex and Gemini were not tried.
+
+**Changed after the first real topic (Frame to Evidence):** the agent had not asked early
+enough what already existed, wrote long replies, took an answer to another question as a yes
+to the frame, tied the risky guess to interview questions, and put notes under `Right
+result`. Rules and one new check now cover all five. How short replies stay over a long chat
+was not tested again.
 
 **To settle the BLOCKED results** (they stay BLOCKED until you report back):
 

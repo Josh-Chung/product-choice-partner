@@ -24,6 +24,10 @@ mark a skipped step as done.
    time, not the future, and names the guess it tests. Include one about what is good
    about the old way (habit) and one about what made them stop or worry when they
    tried something else (anxiety) (P-10).
+   **A talk cannot answer every guess.** It can show that a problem exists and what
+   people did. Whether a thing works, helps or can be used shows only when somebody
+   tries it. Tell the user which guesses need a trial, above all the risky guess, and
+   do not name such a guess behind a question. It waits for the step Test.
 2. Say who to look for: people who already look, pay or built their own fix (P-05).
 3. **Stop and wait.** Set the status to `waiting`. Talking to people is the user's
    work. Never play the person and never invent an answer.
@@ -152,6 +156,7 @@ whose it is, and never write only PASS.
 | 5 | The marks were agreed before the test started | O -- quote the user's yes |
 | 6 | The marks are sensible, and the test can fail | J |
 | 7 | The strongest reason against was really the strongest | J |
+| 8 | The user confirmed the frame before the step Evidence | O -- quote the user's yes |
 
 Run the checks that belong to the step. **After three failed tries** on one check,
 stop, say what is missing, and ask the user.
